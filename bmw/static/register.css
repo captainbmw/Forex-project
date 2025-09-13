@@ -1,0 +1,105 @@
+
+  
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: lightgreen;
+    color: cream;
+    line-height: 1.6;
+}
+ 
+
+/* Header */
+header {
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #00ffff;
+}
+header h1 {
+    font-size: 2.5em;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+nav {
+    margin-top: 10px;
+}
+nav a {
+    color: #e0e0e0;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #00ffff;
+}
+
+
+/* Register Section */
+.register-section {
+    padding: 60px 20px;
+    background-color: #0f0f0f;
+    text-align: center;
+}
+.register-section h2 {
+    font-size: 2.5em;
+    color: #00ffff;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px #00ffff;
+}
+.register-section p {
+    font-size: 1.2em;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+/* Register Form */
+.register-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+.register-form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #00ffff;
+    font-weight: bold;
+}
+.register-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2a2a2a;
+    color: #fff;
+    font-size: 1em;
+}
+.register-form input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #00ffff;
+}
+
+/* Submit Button */
+.register-form button {
+    background-color: #00ffff;
+    color: #0f0f0f;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.register-form button:hover {
+    background-color: #00cccc;
+}

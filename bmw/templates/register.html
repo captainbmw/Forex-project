@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register | CaptainFX</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/register.css">
+</head>
+<body>
+    <header>
+        <h1>CaptainFX</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/contact">Contact</a>
+            <a href="/register">Register</a>
+        </nav>
+    </header>
+
+    <section class="register-section">
+        <h2>Create Your Account</h2>
+        <p>Join CaptainFX and start trading smarter today.</p>
+
+        <form action="/submit_registration" method="POST" class="register-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CaptainFX. All rights reserved.</p>
+    </footer>
+</body>
+</html>
